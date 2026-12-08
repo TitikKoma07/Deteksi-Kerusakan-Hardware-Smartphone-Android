@@ -2,7 +2,7 @@
 
 Aplikasi Streamlit untuk diagnosis awal kerusakan hardware smartphone Android menggunakan **Forward Chaining** dan **Certainty Factor (CF)**. Basis pengetahuan disusun melalui studi literatur dan sumber data terbuka.
 
-## Fitur versi 2.0
+## Fitur
 
 - Konsultasi gejala dengan tingkat keyakinan pengguna.
 - Kandidat kerusakan, gejala pendukung, rincian aturan, dan perhitungan CF.
