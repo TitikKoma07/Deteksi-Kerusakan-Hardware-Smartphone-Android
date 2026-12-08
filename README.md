@@ -1,4 +1,4 @@
-# DigiCare Expert v2.0 — Sistem Pakar Diagnosis Awal Hardware Smartphone
+# Deteksi Kerusakan Hardware Smartphone Android — Sistem Pakar Diagnosis Awal Hardware Smartphone
 
 Aplikasi Streamlit untuk diagnosis awal kerusakan hardware smartphone Android menggunakan **Forward Chaining** dan **Certainty Factor (CF)**. Basis pengetahuan disusun melalui studi literatur dan sumber data terbuka.
 
